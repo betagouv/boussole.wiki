@@ -1,13 +1,13 @@
-La Boussole oriente les jeunes vers des services de proximité et numérique qui peuvent les aider dans l'accès à l'emploi, à la formation, au logement et à la santé.  
+La Boussole oriente les jeunes vers des services de proximité et numériques qui peuvent les aider dans l'accès à l'emploi, à la formation, au logement et à la santé.  
 
 # Service de proximité
-Un service de proximité est incarné par un professionnel sur le territoire. Il s'agit d'une offre de service orientée vers un public cible pour accompagner le jeune vers l'autonomie. 
+Un service de proximité est incarné par un professionnel sur le territoire. Il s'agit d'une offre de service orienté vers un public jeune cible pour l’accompagner vers l'autonomie. 
 
 # Service numérique
-Un service numérique est contenu web qui peut être éditorial ou transactionnel. Il n'est pas forcement porté par un acteur sur le territoire.   
+Un service numérique est du contenu qui peut être éditorial ou transactionnel. Il n'est pas forcement porté par un acteur sur un territoire.   
 
 # Critères discriminants
-L'enjeu de la Boussole est d'orienter le jeune vers les services les plus pertinents sur la base d'une description simple de sa situation et de son besoin. Sur la base de critères simples, les professionnels définissent le public cible auquel s'adresse leur service. 
+L'enjeu de la Boussole est d'orienter les jeunes vers des services pertinents, sur la base d'une description simple de sa situation et de ses besoins. À leur tour, les professionnels définissent des critères qui déterminent le public cible auquel s'adresse leur service. 
 
 # Engagement
-L'utilisateur intéressé par un service de proximité peut laisser ses coordonnées afin d'être rappelé par un professionnel. Chaque professionnel choisit le délai et les modalités selon lesquelles il contactera le jeune, soit son niveau d'engagement. 
+Les jeunes intéressé·e·s par un service de proximité peuvent laisser ses coordonnées afin d'être rappelé·e·s par un·e professionnel·le. Chaque professionnel·le choisit son niveau d'engagement : le délai et les modalités selon lesquelles les jeunes seront contacté·e·s. 
